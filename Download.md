@@ -1,9 +1,9 @@
 
-gradle:
+**gradle:**
 
 `    compile 'com.github.irshulx:laser-native-editor:0.1.0'`
 
-or maven:
+**or maven:**
 
 `    <dependency>`
       `<groupId>com.github.irshulx</groupId>`
